@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240">
+  <style>
+    .bg{fill:#ffffff}.line{stroke:#e5e7eb}.name{fill:#111827}.sub{fill:#6b7280}.acc{fill:#16a34a}.accs{stroke:#16a34a}
+    @media (prefers-color-scheme: dark){.bg{fill:#0d1117}.line{stroke:#21262d}.name{fill:#f0f6fc}.sub{fill:#8b949e}.acc{fill:#3fb950}.accs{stroke:#3fb950}}
+    text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+    .u{stroke-dasharray:220;stroke-dashoffset:220;animation:d 1.2s ease-out .3s forwards}
+    .f{opacity:0;animation:o .8s ease-out forwards}
+    .c{animation:b 1s steps(1) infinite}
+    @keyframes d{to{stroke-dashoffset:0}}@keyframes o{to{opacity:1}}@keyframes b{50%{opacity:0}}
+  </style>
+  <rect class="bg" width="1200" height="240" rx="16"/>
+  <rect class="bg line" x="0.5" y="0.5" width="1199" height="239" rx="16" fill="none" stroke-width="1"/>
+  <text class="sub f" x="72" y="78" font-size="18" letter-spacing="3">HI, I'M</text>
+  <text class="name f" x="72" y="132" font-size="52" font-weight="700" style="animation-delay:.15s">A K M Shamimul Islam</text>
+  <line class="accs u" x1="74" y1="150" x2="294" y2="150" stroke-width="4" stroke-linecap="round"/>
+  <text class="sub f" x="72" y="192" font-size="20" style="animation-delay:.4s">CSE student at AIUB  ·  building real-world solutions with code</text>
+  <rect class="acc c" x="1046" y="104" width="12" height="28" rx="2"/>
+  <text class="sub" x="1000" y="128" font-size="30" font-family="ui-monospace,Consolas,monospace">&gt;_</text>
+</svg>

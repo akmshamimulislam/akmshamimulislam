@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="150" viewBox="0 0 400 150">
+  <style>
+    .bg{fill:#ffffff;stroke:#e5e7eb}.t{fill:#111827}.d{fill:#57606a}.g{fill:#16a34a}.tag{fill:#6b7280}
+    @media (prefers-color-scheme: dark){.bg{fill:#0d1117;stroke:#30363d}.t{fill:#f0f6fc}.d{fill:#8b949e}.g{fill:#3fb950}.tag{fill:#8b949e}}
+    text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+  </style>
+  <rect class="bg" x="0.5" y="0.5" width="399" height="149" rx="12" stroke-width="1"/>
+  <text class="t" x="24" y="40" font-size="17" font-weight="600">Team Assistant</text>
+  <text class="d" x="24" y="70" font-size="13">Chatbot that keeps a team's routines,</text>
+  <text class="d" x="24" y="89" font-size="13">deadlines and links in one place.</text>
+  <circle class="g" cx="29" cy="121" r="5"/>
+  <text class="tag" x="42" y="125" font-size="12">JavaScript  ·  Firebase</text>
+</svg>
