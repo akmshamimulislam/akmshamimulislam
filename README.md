@@ -33,7 +33,7 @@ I study Computer Science and Engineering at American International University-Ba
 ### Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cpp,java,cs,js,ts,html,css,firebase,dotnet,git,github,vscode,visualstudio,python,npm&perline=12" alt="Tech stack">
+  <img src="https://skillicons.dev/icons?i=cpp,java,cs,js,ts,html,css,firebase,dotnet,git,github,vscode,visualstudio,python,npm,git,ae,mysql,andriodstudio,anaconda&perline=12" alt="Tech stack">
 </p>
 
 <br>
