@@ -41,20 +41,11 @@ I study Computer Science and Engineering at American International University-Ba
 ### Activity
 
 <p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=akmshamimulislam&show_icons=true&hide_border=true&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=c9d1d9&include_all_commits=true">
-    <img src="https://github-readme-stats.vercel.app/api?username=akmshamimulislam&show_icons=true&hide_border=true&title_color=16a34a&icon_color=16a34a&include_all_commits=true" width="49%" alt="GitHub stats">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=akmshamimulislam&layout=compact&hide_border=true&bg_color=0d1117&title_color=3fb950&text_color=c9d1d9">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akmshamimulislam&layout=compact&hide_border=true&title_color=16a34a" width="49%" alt="Top languages">
-  </picture>
+  <img src="assets/stats.svg" width="49%" alt="GitHub stats">
+  <img src="assets/langs.svg" width="49%" alt="Top languages">
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=akmshamimulislam&bg_color=0d1117&color=8b949e&line=3fb950&point=f0f6fc&area=true&hide_border=true">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=akmshamimulislam&bg_color=ffffff&color=57606a&line=16a34a&point=111827&area=true&hide_border=true" width="100%" alt="Contribution graph">
-</picture>
+<img src="assets/activity.svg" width="100%" alt="Contributions over the last 31 days">
 
 <br>
 
